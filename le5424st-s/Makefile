@@ -2,6 +2,10 @@ CXX = g++
 CXXFLAGS = -std=c++17 -Wall -Wextra -pedantic -I../clientserver/include
 CLIENTSERVER_LIB = ../clientserver/lib/libclientserver.a
 
+CLIENTSERVER_SRC = \
+    clientserver/src/connection.cc \
+    clientserver/src/server.cc
+
 COMMON_SERVER_SRC = \
 	src/message_handler.cc \
 	src/server_app.cc

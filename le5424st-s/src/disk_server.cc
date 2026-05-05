@@ -8,7 +8,7 @@
 
 int main(int argc, char* argv[]) {
     if (argc != 3) {
-        std::cerr << "Usage: \n";
+        std::cerr << "Usage: disk_server <port> <database-directory>\n";
         return 1;
     }
 
