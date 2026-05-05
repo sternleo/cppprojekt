@@ -1,0 +1,9 @@
+9
+Article 2
+14
+Another author
+81
+A somewhat longer text,
+containing more than one line.
+To be exact, three lines.
+
