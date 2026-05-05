@@ -1,0 +1,38 @@
+News system application
+
+Build:
+    make
+
+Install:
+    make install
+
+Run memory server:
+    ./memory_server <port>
+
+Example:
+    ./memory_server 7777
+
+Run disk server:
+    ./disk_server <port> <database-directory>
+
+Example:
+    ./disk_server 7777 testdb
+
+Run client:
+    ./client <host> <port>
+
+Example:
+    ./client localhost 7777
+
+Client commands:
+    help
+    list-groups
+    create-group
+    delete-group
+    list-articles
+    create-article
+    read-article
+    delete-article
+    quit
+
+The disk server stores its database in the directory given as the second argument
